@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>KESHVEDA Hair Oil</title>
+</head>
+
+<body>
+
+    <!-- Main Header -->
+    <div>
+        <h1>KESHVEDA</h1>
+        <h3>Pure Herbal Hair Oil</h3>
+        <p>Welcome to <span>KESHVEDA</span>, your trusted brand for natural and healthy hair care.</p>
+    </div>
+
+    <!-- About Section -->
+    <div>
+        <h2>About KESHVEDA</h2>
+        <p>
+            <span>KESHVEDA Hair Oil</span> is made from traditional herbal ingredients that help
+            nourish your scalp and strengthen your hair from the roots.
+            Our formula combines nature and Ayurveda for the best results.
+        </p>
+    </div>
+
+    <!-- Benefits Section -->
+    <div>
+        <h2>Benefits</h2>
+
+        <h4>1. Reduces Hair Fall</h4>
+        <p>Regular use of KESHVEDA strengthens hair roots and reduces hair fall.</p>
+
+        <h4>2. Promotes Hair Growth</h4>
+        <p>Herbal ingredients stimulate natural hair growth.</p>
+
+        <h4>3. Nourishes the Scalp</h4>
+        <p>KESHVEDA deeply nourishes the scalp and improves hair texture.</p>
+    </div>
+
+    <!-- Ingredients Section -->
+    <div>
+        <h2>Key Ingredients</h2>
+        <h5>Amla</h5>
+        <p>Rich in Vitamin C and strengthens hair follicles.</p>
+
+        <h5>Bhringraj</h5>
+        <p>Known as the <span>"King of Herbs for Hair"</span>.</p>
+
+        <h5>Coconut Oil</h5>
+        <p>Provides deep conditioning and shine.</p>
+    </div>
+
+    <!-- Contact Section -->
+    <div>
+        <h2>Contact Us</h2>
+        <h6>Email: support@keshveda.com</h6>
+        <h6>Phone: +91 98765 43210</h6>
+        <p>Follow <span>KESHVEDA</span> for healthy, beautiful hair.</p>
+    </div>
+
+</body>
+
+</html>
